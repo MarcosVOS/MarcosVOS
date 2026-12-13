@@ -34,11 +34,14 @@
 
 ## 🚀 Featured Projects
 
-- 🥗 **[Daily Diet API](https://github.com/MarcosVOS/daily-diet-api)** – Meal-tracking API in **Node.js / Fastify / Knex / TypeScript**.
-  → CI/CD enforcing tests, lint and Conventional Commits; Dockerized Postgres; Postman collection.
+- 📚 **[ia-study](https://github.com/MarcosVOS/ia-study)** – Study-question platform generated from course PDFs, in **Go**.
+  → API + workers on a Postgres-backed queue, contract-first OpenAPI, versioned migrations, OTLP traces. [24 ADRs](https://github.com/MarcosVOS/ia-study/tree/main/docs/adr) and a hexagonal layout.
+
+- 🔑 **[jaws](https://github.com/MarcosVOS/jaws)** – Offline JWT inspection CLI in **Go** · 🚧 active development
+  → Decode & inspect tokens locally, without pasting them into a website — built for SSO work. Multi-OS CI, golangci-lint, ADRs.
 
 - 🎨 **[img2audio API](https://github.com/MarcosVOS/img2audioAPI)** – Accessibility API in **Python / FastAPI**.
   → Turns images into spoken audio — OpenAI Vision for text extraction, TTS for narration.
 
-- 🔑 **[jaws](https://github.com/MarcosVOS/jaws)** – Offline JWT inspection CLI in **Go** · 🚧 active development
-  → Decode & inspect tokens locally, without pasting them into a website — built for SSO work. Multi-OS CI, golangci-lint, ADRs.
+- 🥗 **[Daily Diet API](https://github.com/MarcosVOS/daily-diet-api)** – Meal-tracking API in **Node.js / Fastify / Knex / TypeScript**.
+  → CI/CD enforcing tests, lint and Conventional Commits; Dockerized Postgres; Postman collection.
