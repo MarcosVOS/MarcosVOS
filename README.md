@@ -57,7 +57,7 @@
   → Three CI gates before a merge: 50 end-to-end tests against a real PostgreSQL, formatting, and Conventional Commits. Dockerized Postgres; Postman collection.
 
 
-## 🎤 Talks & Learning
+## 🎤 Talks 
 
 - **Golang Day · Golang SP** (Aug 2023) — *"Golang e a migração de uma API Node.js"*: the incremental, feature-by-feature rewrite and the latency gains measured endpoint by endpoint.
 
