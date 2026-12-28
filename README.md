@@ -61,7 +61,7 @@
 
 - **Golang Day · Golang SP** (Aug 2023) — *"Golang e a migração de uma API Node.js"*: the incremental, feature-by-feature rewrite and the latency gains measured endpoint by endpoint.
 
-## Training
+## 📚 Training
 - **Ardan Labs** — Ultimate AI and Ultimate Software Design, in person with Bill Kennedy (São Paulo, 2026); Ultimate Go Bundle and Practical Go Development with AI Agents (2026).
 
 
